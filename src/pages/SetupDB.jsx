@@ -92,21 +92,21 @@ export default function SetupDB() {
       setStatus('Populating "internal_promos" collection...');
       const internalPromos = [
         {
-          campaignName: 'Internal Promo 1',
+          campaignName: 'SALE 1',
           title: 'Summer Tech Bundle',
           description: 'Get our top 3 gadgets in a single bundle and save 30% instantly.',
           imageUrl: 'https://images.unsplash.com/photo-1550009158-9ebf6d1736eb?w=1200&q=80',
           linkUrl: '/products'
         },
         {
-          campaignName: 'Internal Promo 2',
+          campaignName: 'OFFER',
           title: 'Flash Sale: 50% Off',
           description: 'Limited time offer on all premium audio accessories.',
           imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&q=80',
           linkUrl: '/products'
         },
         {
-          campaignName: 'Internal Promo 3',
+          campaignName: 'Promo',
           title: 'VIP Member Access',
           description: 'Sign in to unlock exclusive pricing on new arrivals.',
           imageUrl: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1200&q=80',
